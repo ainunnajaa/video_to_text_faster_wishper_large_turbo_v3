@@ -1,0 +1,12 @@
+# Dipakai oleh notebook.ipynb (venv: .venv_cuda, Python 3.12)
+# PyTorch CUDA 12.6 dipasang terpisah (menyediakan DLL CUDA 12 + cuDNN 9 untuk CTranslate2):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+faster-whisper
+huggingface_hub>=0.26
+numpy
+imageio-ffmpeg   # membawa binary ffmpeg, tidak perlu install ffmpeg manual
+gradio>=5        # dashboard web
+tqdm
+# Hanya jika muncul error cudnn/cublas DLL not found di Windows:
+# nvidia-cudnn-cu12
+# nvidia-cublas-cu12
